@@ -1,0 +1,38 @@
+源码与素材来源
+
+自有代码按根目录MIT许可。第三方组件按各源文件声明及随附许可证适用，分类范围见THIRD_PARTY_NOTICES.md。
+
+1. Efinix / SaxonSoc BSP
+software/sources/unit06/d03/d01/cpu/d00/vendor保存Efinix及SaxonSoc相关声明。licenses/BSP_LICENSE.MD保存对应许可原文。
+
+2. printf
+print_full.h保存mpaland printf的MIT许可及来源链接。
+
+3. 数学库
+target_kernel_pair.h保存Newlib正弦/余弦核来源、Sun Microsystems版权和许可。构建使用工具链提供的Newlib/libm。
+
+4. 游戏与关卡
+software/sources/unit11/game及关卡数据沿用本项目的前序C1/T93工程，包含当前RISC-V平台适配、输入、调度和渲染实现。
+部分模块保留第三方行为重建记录，例如game/advanced_dev/d04/src/d13/engine/homing.h中的Reimu UpdateHomingShot定位注释（0x450320），以及facts_6a.inc、facts_6b.inc的数值重建说明。各文件中的原有来源与许可声明随源码保存。
+
+5. 图形素材
+target_game_art.c中的替代精灵采用AI辅助生成的图形数据，以RGB565数组保存。
+software/assets/type10_original.png保存项目提供的type10参考图，target_type10_art.inc为对应RGB565数据。
+原图SHA256：0279fb56458454d6eedc2ecc7d6574d5f02ffc1a048bee2fda45dc76c19936bb。
+software/sources/unit11/src/target_type10_art.inc保存对应RGB565数据，由target_game_art.c引用。
+target_stress_alpha_orb.inc为几何与颜色计算生成的16×16圆弹，运行时由颜色键和Alpha后端处理。
+Last Word飞机与其他派生图形的说明位于对应源文件。
+
+6. 供应商硬件
+SoC、DDR、PLL、FIFO和相关网表保留供应商版权、工具生成标记及许可声明。
+当前HDMI通路保留dvi_tx/dvi_encoder.v和dvi_tx/encode.v；encode.v保留原有Xilinx/Bob Feng版权和免责声明。
+前序HDMI参考目录中的ALINX声明原文保留如下：
+Copyright (c) 2017,ALINX(shanghai) Technology Co.,Ltd
+All rights reserved
+This source file may be used and distributed without restriction provided
+that this copyright statement is not removed from the file and that any
+derivative work contains the original copyright notice and the associated
+disclaimer.
+
+7. 板卡硬件资料
+docs/hardware保存Ti60F225 DemoBoard V4配套原始原理图（20261012）、装配图及QSE转排针子卡资料。文件内容与原始资料一致，保留原有版本及来源标识。

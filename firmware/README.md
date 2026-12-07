@@ -17,6 +17,8 @@ firmware/
 
 `FLASH_LAYOUT.json`保留应用、Boot、JTAG配置、active配置及Flash镜像的身份。下载文件校验值位于同一Release的`SHA256SUMS.txt`。源码文件清单与预编译固件清单分别校验；完整迁移包包含两者。
 
+运行包的`firmware/licenses/`保存自有代码MIT、BSP、printf、数学核及视频/硬件原始告示。分发固件时随固件保留这些文件，具体组件范围见其中的`SOURCE_NOTICE.txt`。
+
 应用ELF SHA256：`e9ccf56db63ecf453cbeaf02eb1c68d541edb693c8e5685a7090ca2e10e83445`。
 
 JTAG配置SHA256：`ee189d405722937687cbf5fcd79d048718d3fc76ccf3c67fe6bc44e0118020cc`。

@@ -1,0 +1,12 @@
+/* Polynomial coefficients and formula order from Newlib k_sin.c/k_cos.c:
+ * https://github.com/mirror/newlib-cygwin/tree/master/newlib/libm/math
+ * ====================================================
+ * Copyright (C) 1993 by Sun Microsystems, Inc. All rights reserved.
+ * Developed at SunPro, a Sun Microsystems, Inc. business.
+ * Permission to use, copy, modify, and distribute this
+ * software is freely granted, provided that this notice
+ * is preserved.
+ * ====================================================
+ * Explicit FMAs reproduce this target's linked Newlib instruction graphs.
+ * Independent sine/cosine polynomial chains can be scheduled together.
+ */

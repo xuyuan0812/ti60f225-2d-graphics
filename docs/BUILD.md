@@ -120,6 +120,6 @@ python tools/prepare_flash.py --app build/application/application_rebuilt.elf --
 
 ## 校验
 
-FILES.sha256记录归档文件身份。Flash头和载荷采用CRC32，入口为0x00001000。随包应用和Boot经独立目录重建，加载内容与固件一致；HEX/BIN内容及Flash地址边界已校验。
+FILES.sha256记录当前源码归档的文件身份。Flash头和载荷采用CRC32，入口为0x00001000。R8留存记录中，应用和Boot经独立目录重建，加载内容与固件一致，HEX/BIN内容及Flash地址边界已校验。本次独立仓库迁移另记录源码身份、运行包组合、Flash重组及Boot RAM生成检查，结果见对应发布说明。
 
 Efinix Programmer手册：https://www.efinixinc.com/docs/efinity-pgm-v4.1.pdf
