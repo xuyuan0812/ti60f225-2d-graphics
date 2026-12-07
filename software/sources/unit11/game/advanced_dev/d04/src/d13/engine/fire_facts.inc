@@ -1,0 +1,22 @@
+typedef struct { unsigned sub,tick; rb_descriptor d; int random_angle; } FireFact;
+static const FireFact fire_facts[]={
+{0,1,{.mode=RB_FAN_AIMED,.count1=1,.count2=1,.type=0,.color=6,.speed1=1,.speed2=0.5,.angle=0,.angle_step=0.1847995669,.flags=515,.spawn_sound=7},0},
+{1,0,{.mode=RB_FAN_AIMED,.count1=3,.count2=2,.type=2,.color=2,.speed1=1.799999952,.speed2=0.5,.angle=0,.angle_step=0.08975978941,.flags=515,.spawn_sound=7},0},
+{1,30,{.mode=RB_CIRCLE,.count1=32,.count2=1,.type=2,.color=2,.speed1=1.100000024,.speed2=0.5,.angle=0,.angle_step=0.1847995669,.flags=515,.spawn_sound=7},0},
+{3,0,{.mode=RB_FAN_AIMED,.count1=3,.count2=2,.type=2,.color=2,.speed1=1.799999952,.speed2=0.5,.angle=0,.angle_step=0.08975978941,.flags=515,.spawn_sound=7},0},
+{3,30,{.mode=RB_CIRCLE,.count1=32,.count2=1,.type=2,.color=2,.speed1=1.100000024,.speed2=0.5,.angle=0,.angle_step=0.1847995669,.flags=515,.spawn_sound=7},0},
+{5,30,{.mode=RB_CIRCLE,.count1=32,.count2=1,.type=2,.color=6,.speed1=1.100000024,.speed2=0.5,.angle=0,.angle_step=0.1847995669,.flags=515,.spawn_sound=7},1},
+{6,100,{.mode=RB_CIRCLE_AIMED,.count1=2,.count2=1,.type=3,.color=6,.speed1=1.299999952,.speed2=0.5,.angle=0,.angle_step=0.1847995669,.flags=3,.spawn_sound=7},0},
+{7,40,{.mode=RB_CIRCLE_AIMED,.count1=2,.count2=1,.type=3,.color=6,.speed1=1.600000024,.speed2=0.5,.angle=0,.angle_step=0.1847995669,.flags=3,.spawn_sound=7},0},
+{7,72,{.mode=RB_CIRCLE_AIMED,.count1=2,.count2=1,.type=3,.color=6,.speed1=1.600000024,.speed2=0.5,.angle=0,.angle_step=0.1847995669,.flags=3,.spawn_sound=7},0},
+{8,1,{.mode=RB_CIRCLE_AIMED,.count1=2,.count2=1,.type=3,.color=6,.speed1=2,.speed2=0.5,.angle=0,.angle_step=0.1847995669,.flags=3,.spawn_sound=7},0},
+{8,17,{.mode=RB_CIRCLE_AIMED,.count1=2,.count2=1,.type=3,.color=6,.speed1=2,.speed2=0.5,.angle=0,.angle_step=0.1847995669,.flags=3,.spawn_sound=7},0},
+{8,33,{.mode=RB_CIRCLE_AIMED,.count1=2,.count2=1,.type=3,.color=6,.speed1=2,.speed2=0.5,.angle=0,.angle_step=0.1847995669,.flags=3,.spawn_sound=7},0},
+{9,1,{.mode=RB_CIRCLE_AIMED,.count1=3,.count2=1,.type=3,.color=6,.speed1=2.599999905,.speed2=0.5,.angle=0,.angle_step=0.1847995669,.flags=3,.spawn_sound=7},0},
+{9,9,{.mode=RB_CIRCLE_AIMED,.count1=3,.count2=1,.type=3,.color=6,.speed1=2.599999905,.speed2=0.5,.angle=0,.angle_step=0.1847995669,.flags=3,.spawn_sound=7},0},
+{9,17,{.mode=RB_CIRCLE_AIMED,.count1=3,.count2=1,.type=3,.color=6,.speed1=2.599999905,.speed2=0.5,.angle=0,.angle_step=0.1847995669,.flags=3,.spawn_sound=7},0},
+{9,25,{.mode=RB_CIRCLE_AIMED,.count1=3,.count2=1,.type=3,.color=6,.speed1=2.599999905,.speed2=0.5,.angle=0,.angle_step=0.1847995669,.flags=3,.spawn_sound=7},0},
+{9,33,{.mode=RB_CIRCLE_AIMED,.count1=3,.count2=1,.type=3,.color=6,.speed1=2.599999905,.speed2=0.5,.angle=0,.angle_step=0.1847995669,.flags=3,.spawn_sound=7},0},
+{11,30,{.mode=RB_CIRCLE,.count1=32,.count2=1,.type=2,.color=6,.speed1=1.100000024,.speed2=0.5,.angle=0,.angle_step=0.1847995669,.flags=515,.spawn_sound=7},1},
+{13,0,{.mode=RB_FAN_AIMED,.count1=1,.count2=1,.type=3,.color=10,.speed1=0.8000000119,.speed2=0.5,.angle=0,.angle_step=0.1847995669,.flags=520,.spawn_sound=7},0},
+};

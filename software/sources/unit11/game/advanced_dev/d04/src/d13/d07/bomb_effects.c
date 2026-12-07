@@ -1,0 +1,8 @@
+#include "bomb_effects.h"
+#include <string.h>
+void bb_effect_pool_init(BbEffectPool*p){memset(p,0,sizeof(*p));}
+static void spawn(BbEffectPool*p,int count,int lifetime,int random,const BbEffectHost*h){for(int i=0;i<512&&count;i++){unsigned n=p->cursor;p->cursor=(n+1)%512;if(p->slot[n].remaining)continue;p->slot[n].remaining=lifetime;p->slot[n].fraction=0;if(random){h->random_range(h->context,256);h->random_range(h->context,256);}count--;}}
+static int shake(BbEffectPool*p){for(int i=0;i<32;i++)if(!p->shaking[i]){p->shaking[i]=1;rfc_assign(&p->shake[i],0);return 1;}p->error=1;return 0;}
+int bb_effect_pool_event(BbEffectPool*p,int e,const BbEffectHost*h){if(!h||!h->random_range||!h->random_bounded)return 0;switch(e){case BB_BEGIN:case BB_BARRIER_SPAWN:return 1;case BB_ORB_RING:spawn(p,1,40,0,h);return 1;case BB_ORB_EXPLOSION:spawn(p,8,30,1,h);return shake(p);case BB_SEAL_TARGET:spawn(p,1,30,0,h);spawn(p,1,30,0,h);return shake(p);case BB_BARRIER_BREAK:return shake(p);case BB_DAMAGE_HIT:spawn(p,1,40,1,h);return 1;case BB_DIRECT_HIT:spawn(p,1,30,1,h);return 1;default:p->error=1;return 0;}}
+void bb_effect_pool_tick(BbEffectPool*p,float dt,int frozen){if(frozen)return;for(int i=0;i<512;i++){BbEffectSlot*s=&p->slot[i];if(s->remaining>0){int age=0;rfc_tick_parts(&age,&s->fraction,dt);s->remaining-=age;}}}
+int bb_effect_pool_shake(BbEffectPool*p,float dt,int frozen,int screen_counter,const BbEffectHost*h){if(frozen)return 0;if(!h||!h->random_bounded)return -1;for(int i=0;i<32;i++){if(!p->shaking[i])continue;if(screen_counter){p->shaking[i]=0;continue;}rfc_tick(&p->shake[i],dt);if(p->shake[i].current>=16){p->shaking[i]=0;continue;}h->random_bounded(h->context,3);h->random_bounded(h->context,3);}return p->error?-1:0;}

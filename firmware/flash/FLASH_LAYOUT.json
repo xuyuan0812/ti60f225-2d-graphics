@@ -1,0 +1,64 @@
+{
+  "application": 165,
+  "hardware": 80,
+  "device": "Ti60F225",
+  "cpu_mhz": 250,
+  "gpu_mhz": 100,
+  "ddr_mhz": 400,
+  "application_elf_sha256": "e9ccf56db63ecf453cbeaf02eb1c68d541edb693c8e5685a7090ca2e10e83445",
+  "boot_elf_sha256": "37cd1caa57427c720e5e5d369dc36cfe5c65816e9dabda96bc4edbb700908f8f",
+  "jtag_fpga_sha256": "ee189d405722937687cbf5fcd79d048718d3fc76ccf3c67fe6bc44e0118020cc",
+  "active_config_decoded_sha256": "3b69914c1d449af5c1d727d3555133d113176fdfaaf702fc1cad509a51d7e9c3",
+  "flash_capacity_bytes": 8388608,
+  "span_bytes": 7609988,
+  "span_mib": 7.257450103759766,
+  "tail_free_bytes": 778620,
+  "tail_free_kib": 760.37109375,
+  "used_percent": 90.71812629699707,
+  "write_start_address": 0,
+  "layout": [
+    {
+      "component": "FPGA active configuration including actual Flash Boot",
+      "start": 0,
+      "bytes": 989262
+    },
+    {
+      "component": "Reserved gap,0xFF",
+      "start": 989262,
+      "bytes": 2680754
+    },
+    {
+      "component": "GMI1 header",
+      "start": 3670016,
+      "bytes": 64
+    },
+    {
+      "component": "Application165 LOAD payload",
+      "start": 3670080,
+      "bytes": 3939908
+    },
+    {
+      "component": "Free after image",
+      "start": 7609988,
+      "bytes": 778620
+    }
+  ],
+  "payload_crc32": "d12e1f65",
+  "header_crc32": "e3731099",
+  "images": [
+    {
+      "name": "flash_image.hex",
+      "file_bytes": 30439952,
+      "sha256": "9ac6b008c63f68334b70f80918f1a7f46b88613a1a52ab4a551bee7dd7528b3c"
+    }
+  ],
+  "status": "IMAGE_READY",
+  "hex_encoding": "Efinity ASCII byte-per-line",
+  "checks": [
+    "GMI1 header CRC32",
+    "Application CRC32",
+    "ELF LOAD payload identity",
+    "HEX/BIN byte identity",
+    "8MiB capacity"
+  ]
+}

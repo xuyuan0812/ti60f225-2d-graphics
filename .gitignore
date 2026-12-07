@@ -1,0 +1,45 @@
+# Local build and debug outputs
+/build/
+/runtime/
+/tmp/
+__pycache__/
+*.py[cod]
+*.o
+*.d
+*.map
+*.vcd
+*.vvp
+*.gtkw
+*.exe
+*.log
+*.synctex.gz
+
+# EDA intermediate directories
+work_syn/
+work_pnr/
+work_pt/
+work_dbg/
+outflow/
+.Xil/
+
+# Prebuilt firmware is distributed in versioned Release assets.
+/firmware/*.elf
+/firmware/*.bit
+/firmware/flash/*.elf
+/firmware/flash/*.hex
+/firmware/flash/*.bin
+
+# FPGA/Boot RAM .bin and .hex inputs elsewhere remain tracked.
+
+# Local workflow, editor and OS files
+/.superpowers/
+/.worktrees/
+/.vscode/
+/.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+.env
+.env.*

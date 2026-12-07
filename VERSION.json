@@ -1,0 +1,20 @@
+{
+  "release": "app165",
+  "hardware": "080",
+  "device": "Ti60F225",
+  "cpu_mhz": 250,
+  "gpu_mhz": 100,
+  "ddr_mhz": 400,
+  "software_entry": "software/sources/unit00/main_focus_key0.c",
+  "fpga_project": "hardware/fpga/par/ddr_demo_ti60/ddr_demo_ti60.xml",
+  "application_elf": "firmware/application.elf",
+  "application_sha256": "e9ccf56db63ecf453cbeaf02eb1c68d541edb693c8e5685a7090ca2e10e83445",
+  "fpga_bitstream": "firmware/fpga_cpu250.bit",
+  "fpga_sha256": "ee189d405722937687cbf5fcd79d048718d3fc76ccf3c67fe6bc44e0118020cc",
+  "flash_hex": "firmware/flash/flash_image.hex",
+  "flash_span_bytes": 7609988,
+  "flash_capacity_bytes": 8388608,
+  "flash_tail_free_bytes": 778620,
+  "package_revision": 8,
+  "generated_flash_bin": "build/flash/flash_image.bin"
+}
